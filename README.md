@@ -1,6 +1,6 @@
 # broccostretch
 
-Tool for giving you full stretched res in Valorant - lightweight and sits in
+Tool for giving you true stretched res in Valorant - lightweight and sits in
 your taskbar!
 
 This repository only hosts releases.
