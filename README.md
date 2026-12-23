@@ -1,7 +1,7 @@
 # broccostretch
 
-Tool for giving you true stretched res in Valorant - lightweight and sits in
-your taskbar!
+Tool for giving you true stretched res in Valorant and Counter-Strike 2 -
+lightweight and sits in your taskbar!
 
 This repository only hosts releases.
 
@@ -16,8 +16,8 @@ Older versions are on the [releases page](https://github.com/michael-aguilar/bro
 You need an administrator account. The app isn't code-signed, so if "Windows
 protected your PC" appears, select **More info**, then **Run anyway**.
 
-Turn on **Stretch Valorant**, then play. The app updates itself. Uninstall it
+Turn on your game, then play. The app updates itself. Uninstall it
 from **Settings → Apps**.
 
-Not made or supported by Riot Games. A Valorant update could stop it from
+Not made or supported by Riot Games or Valve. A game update could stop it from
 working.
